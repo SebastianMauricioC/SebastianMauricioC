@@ -38,10 +38,3 @@ Here are some ideas to get you started:
 </a>
 
 </br>
-
-## ⌨ Stats
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SebastianMauricioC&layout=donut)](https://github.com/SebastianMauricioC/github-readme-stats) 
-![Sebastian's GitHub stats](https://github-readme-stats.vercel.app/api?username=SebastianMauricioC&show_icons=true&theme=transparent)
-
-</br>
