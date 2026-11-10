@@ -1,5 +1,7 @@
 ### Welcome to my profile 🚀
 
+##### My name is Sebastián Cabrera, CS Graduate from Santiago de Chile.
+
 <!--
 **SebastianMauricioC/SebastianMauricioC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
