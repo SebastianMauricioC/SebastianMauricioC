@@ -1,42 +1,34 @@
-### Welcome to my profile 🚀
+<h1 align="center">Hi, I'm Sebastián 👋</h1>
 
-##### My name is Sebastián Cabrera, CS Graduate from Santiago de Chile.
+<p align="center">
+  <b>Computer science graduate from Santiago, Chile.</b><br>
+  I build backends, tinker with old consoles and watch way too many films.
+</p>
 
-<!--
-**SebastianMauricioC/SebastianMauricioC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Java, Spring Boot">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C%20%2F%20C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C and C++">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- ⚡ Fun fact: ...
--->
+## 🎮 Wii homebrew
 
-## 📲 Check my social media out
+I like making old hardware nicer to use.
 
-<a href="https://www.linkedin.com/in/scabreratorres/">
-  <img width="40" src="https://i.imgur.com/Z4F1ftW.png" alt="backloggd">
-  <span>LinkedIn</span>
-</a>
+| Project | What it is |
+|---|---|
+| [**Snes9x Lumen**](https://github.com/SebastianMauricioC/Snes9xLumen) | A SNES emulator for the Wii. Light console-style menu, cover art downloaded in-app, USB controllers that just work (DualShock 4, DualSense, GameCube adapter), and **RetroAchievements**. |
+| [**WiiStation fork**](https://github.com/SebastianMauricioC/WiiSXRX_2022) | A PS1 emulator for the Wii, with 43 USB controllers built in and Nintendont-style `.ini` support. |
 
-<br>
-<br>
+## 🛠️ Other things I've built
 
-<a href="https://letterboxd.com/Mintway/">
-  <img width="40" src="https://i.imgur.com/STTXmdN.png" alt="letterbox">
-  <span>Letterboxd</span>
-</a>
+- [**FeriaYa**](https://github.com/SebastianMauricioC/FeriaYa): pre-order backend for Chilean street markets, so customers reserve and pick up in a time slot without queuing. Java 21, Spring Boot, PostgreSQL, RabbitMQ and Redis, as a modular monolith with no overselling under concurrency.
+- [**Emulearn**](https://github.com/SebastianMauricioC/Emulearn): learn languages through emulation.
 
-<br>
-<br>
+## 📫 Say hi
 
-<a href="https://backloggd.com/u/UnmistakableRin/">
-  <img width="40" src="https://i.imgur.com/Pgxoenl.png" alt="backloggd">
-  <span>Backloggd</span>
-</a>
-
-</br>
+Ask me about Wii homebrew, emulation or Spring Boot, or tell me your favourite film: I love cinema, and you can see what I watch on [Letterboxd](https://letterboxd.com/Mintway/). My other links are in the sidebar.
